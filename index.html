@@ -9,14 +9,9 @@
 :root{
  --bg:#f7faf6; --card:#e9f4ea; --card-h:#dbeedd; --line:#c6e2c8;
  --fg:#1b1f1b; --mut:#7b857b; --accent:#2e7d32; --quote:#f1f7f1;
+ color-scheme:light;
  --sans:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
- --bg:#121612; --card:#1b261c; --card-h:#223224; --line:#2f4631;
- --fg:#e4ebe4; --mut:#8e9a8e; --accent:#7fc683; --quote:#172018; color-scheme:dark}}
-:root[data-theme="dark"]{
- --bg:#121612; --card:#1b261c; --card-h:#223224; --line:#2f4631;
- --fg:#e4ebe4; --mut:#8e9a8e; --accent:#7fc683; --quote:#172018; color-scheme:dark}
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.7}
