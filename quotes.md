@@ -734,8 +734,6 @@ The most dangerous form of blindness is beleiving that your perspective is the o
 ---
 【你花了多少钱？】
 ---
-《多重时空是什么》
----
 【新9强】
 脱离轮回意愿强
 效率第一强
@@ -751,6 +749,4 @@ The most dangerous form of blindness is beleiving that your perspective is the o
 出世：脱离轮回。
 ---
 昨晚看到有一个人在梦里大喊“我要入梦”！
----
-《终极真相：本源与个体的关系》
 ---
