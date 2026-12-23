@@ -715,8 +715,7 @@ The most dangerous form of blindness is beleiving that your perspective is the o
 《空间是什么》
 ---
 《催醒班末位淘汰的“唯一”记录保持者》（2026-11-30）
-👀 为什么G2(郭某)是催醒班末位淘汰的“唯一”记录保持者❓ 
-​
+👀 为什么G2(郭某)是催醒班末位淘汰的“唯一”记录保持者❓
 唯一一个造假意识强度的。
 唯一一个意识强度掉到2还收不住脚的。
 唯一一个连预备班水平都达不到、再降级也无处可降的。
@@ -729,10 +728,9 @@ The most dangerous form of blindness is beleiving that your perspective is the o
 唯一一个依赖元哥名气来赚钱的。
 唯一一个伪造元哥网名、伪造截屏的。
 唯一一个靠造假来骗钱的。
-​
 😂 还有一个特别的“唯一”：
 13. 唯一一个男人请年轻女孩吃饭的钱，一年半以后还能要回来。 😂
-​打假骗子​​​
+打假骗子
 ---
 【你花了多少钱？】
 ---
