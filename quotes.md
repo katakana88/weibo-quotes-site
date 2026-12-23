@@ -107,48 +107,15 @@ T组的双刃剑：虽然是个催眠系统，也可当作催醒系统
 ---
 邪道=我正它邪。正道=海纳百川。
 ---
-Educate a fish to climb a tree?
----
 真正重要的东西，不是用肉眼/灵眼看到的，而是用心看到的。
 ---
 Theory is when you know everything but nothing works.
 Practice is when everything works but no one knows why.
 ---
-# 元吾氏 微博语录 · 2019
-Synchronization of 100 metronomes.
----
-Pendulum Effect.
----
-电影《盒子》
----
-Universe Inside Me.
----
-获奖小电影《男孩丹尼》
----
-小电影：柏拉图《洞穴寓言》
----
-动画片《转世》
----
 # 元吾氏 微博语录 · 2020
 2020年关键词：自由意识🆓
 ---
-分享视频
----
-央视报道：美国联邦调查局公布罗斯维尔外星人解密档案
----
-央视报道2: FBI公开罗斯维尔神秘档案
----
-What do you practice everyday?
----
-小电影：《阎王和孟婆》
----
-电影："Iteration 1"（迭代1）
----
 瓦伦达效应：成功必须专注过程，而非结果。
----
-你以为...
----
-CYMATICS
 ---
 花半秒钟就看透事物本质的人，和花一辈子都看不清事物本质的人，注定是截然不同的命运。
 ---
@@ -156,14 +123,8 @@ CYMATICS
 90%的方法：占用了90%的时间，起到了10%的作用。
 10%的方法：占用了10%的时间，起到了90%的作用。
 ---
-蚂蚁的世界观
----
 # 元吾氏 微博语录 · 2021
 2021年关键词：集体意识。
----
-电影：《矩阵》
----
-《反催眠百科》
 ---
 影片《崇高之上》
 ---
@@ -179,10 +140,6 @@ Knowing yourself is the beginning of all wisdom.
 3）真一元：正+负=包含一切。（执其两端得其中，不否定任何，不执中而自然得中）
 ---
 “意念影响DNA”实验视频
----
-CCTV：洛马前工程师曝光“外星人”照片
----
-CCTV：前CIA探员揭露外星人
 ---
 俄罗斯总理梅德韦杰夫被采访时回答有关外星人的问题
 ---
@@ -273,8 +230,6 @@ The tragedy lies in having NO GOAL to reach.
 The advantage in life, in business and wartime goes to the competitor that does not flinch and does not broadcast its game plan.
 生活、商业和战争中的占优势者，是那些不退缩而且不宣扬其游戏计划的玩家。
 ---
-My favorite speech: “Ransom to Bounty”. 😜
----
 本源：已知，永远在1%以下；未知，永远在99%以上。
 ---
 弱者，追求已知/安全感。 
@@ -292,10 +247,6 @@ My favorite speech: “Ransom to Bounty”. 😜
 失去记忆=失去智慧。
 ---
 # 元吾氏 微博语录 · 2022
-2017年的单人投影技术
----
-2018年的双人投影技术
----
 如果今天的你=昨天的你，你还好意思活着么？
 ---
 脱离轮回的准备：
@@ -308,11 +259,7 @@ My favorite speech: “Ransom to Bounty”. 😜
 ---
 2022年关键词：阳性矩阵。
 ---
-2022年 阳性矩阵 贺岁片
----
 轮回，是因为有念头折射的元世界。所有的东西都是假的，包括你的肉体，你的身份，你的家庭。正所谓：我有明珠一颗，久被尘劳关锁。而今尘尽光生，照破青山万朵。
----
-2022 阳性矩阵（中英双语）
 ---
 修真的终极，就是发现一切都是假的。 
 你还在当真吗？
@@ -394,10 +341,6 @@ No lonely wolf, always team up.
 “So long as you're still worried about what others think of you, you are owned by them. Only when you require no approval from outside yourself can you own yourself.” (Neale Donald Walsch)
 “只要你还在担心别人会怎么看你，他们就能奴役你；只有你再也不从自身之外寻求肯定，才能成为自己的主人。”
 ---
-外星人👽的秘密㊙️？
----
-知道你自己其实就是外星人吗👽😜
----
 灵魂修炼的最重点：“把弱点变成强点”。
 ---
 理论空谈，是实修的最大心障。
@@ -447,8 +390,6 @@ No lonely wolf, always team up.
 灵魂修炼的最难点：难以面对自己的弱点。
 灵魂修炼，重点是修自己的弱点。
 ---
-小电影《漂浮》(Float)
----
 为什么古语说“地狱门前僧道多”？
 ---
 每分每秒，
@@ -457,8 +398,6 @@ No lonely wolf, always team up.
 ---
 # 元吾氏 微博语录 · 2023
 2023年关键词：“记忆恢复”
----
-Do You Remember?
 ---
 意识大了，内在就大了。
 意识小了，外在就大了。
@@ -482,11 +421,7 @@ Do one thing every day that scares you.
 ---
 存在…不存在…存在…不存在…存在…不存在… =宇宙的脉动
 ---
-What is Timeline?
----
 Only if you know the system well enough, you can escape it.
----
-两个医学案例。
 ---
 意识，只有一个。
 意识焦点，有无数个。
@@ -496,8 +431,6 @@ Only if you know the system well enough, you can escape it.
 ---
 谁黑？谁白？
 当真了吗？
----
-你敢舍命一博吗？
 ---
 如何高效提升意识强度？
 每天修炼自己的意识强度最低点。
@@ -531,15 +464,11 @@ Wisdom is walking towards 2 opposite directions at the same time.
 天下之至柔，驰骋天下之至坚。
 ——阴谋的原理
 ---
-If I was the devil…
----
 毒瘾=反复体验。
 反复体验=轮回。
 ---
 # 元吾氏 微博语录 · 2024
 2024年关键词：“双向意识”☯️
----
-🐲2024「龙族复兴」之始🐲
 ---
 每一个ID的背后，都是全部的本源意识♾️。
 每一个ID，都只是本源的一个游戏角色🎭。
@@ -549,8 +478,6 @@ Lies are many.
 ---
 Humans are HOOKED 📲
 Machines are LEARNING 👀
----
-♾️万物本源♾️
 ---
 这还只是意识强度4-6的AI
 意识强度30的AI还在后面
@@ -613,10 +540,6 @@ If you have never failed, you have never tried anything new.
 造幻容易，破幻难。
 人人都会造幻，但不是人人都会破幻。
 ---
-什么是灵魂合一
----
-被催眠的人类，在元哥眼里是酱紫的😂
----
 在所有弱点中, 最大的弱点就是害怕暴露弱点。
 ---
 情绪使人变蠢。
@@ -670,20 +593,12 @@ The most dangerous form of blindness is beleiving that your perspective is the o
 ---
 当真程度=入幻程度。
 ---
-一个灵魂唤醒另一个灵魂…再下一个…
----
 ⚠️ 通告：
 催醒法游戏不再招收 2026年7月6日之后加入“古零潜意识催眠”者。
 因造假行为，“古零潜意识催眠”已经被所有催醒游戏联盟列入黑名单，与旧T组残余视为等同。
 特此通告。
 ---
 路遥知马力，日久见人心。
----
-《本源是什么》
----
-《本源全层面vs小我单一层面》
----
-《本源全角度vs小我单一角度》
 ---
 《破权威幻》（2026-10-25）
 经验不是事前的：
@@ -706,13 +621,9 @@ The most dangerous form of blindness is beleiving that your perspective is the o
 所以，请不要假设：一个成功者事前能知道“你”如何能觉醒。
 一个成功者，他自己都不能事前知道他自己如何能觉醒，怎么会事前知道“你”如何能觉醒呢？
 ---
-《时间是什么》
----
 学好需要一百年，学坏只要一天。
 ---
 脱离轮回需要几十年，坠入轮回只要一瞬间。
----
-《空间是什么》
 ---
 《催醒班末位淘汰的“唯一”记录保持者》（2026-11-30）
 👀 为什么G2(郭某)是催醒班末位淘汰的“唯一”记录保持者❓
